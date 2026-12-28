@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Temporary / downloaded scan files
+vt_scanner_bot/
+tmp/
+*.tmp
+*.zip
+*.exe
+
+# Logs
+*.log
+
+# Testing / packaging
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Editors & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
